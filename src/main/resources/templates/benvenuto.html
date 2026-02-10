@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benvenuto</title>
+</head>
+
+<body>
+    <header style="text-align: center; color:red">
+        <h1>Questa è la pagina di benvenuto</h1>
+    </header>
+    <main style="display:flex; flex-direction: column; align-items: center; justify-content: center; width: 0 auto; height: 80vh; font-size: larger;">
+        <p>Benvenuto <span style="text-transform: capitalize; font-weight: 600;" th:text="${nome}"> </p>
+        <p>Grazie per aver testato la nostra pagina di benvenuto! </p>
+    </main>
+</body>
+
+</html>
